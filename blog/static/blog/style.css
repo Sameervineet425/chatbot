@@ -1,0 +1,80 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fefefe;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+h1 {
+    text-align: center;
+    color: #444;
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+#chatbot {
+    width: 80%;
+    max-width: 600px;
+    margin: 0 auto 20px auto;
+    padding: 20px;
+    background-color: #f1f1f1;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    overflow-y: auto;
+    max-height: 400px;
+}
+
+.botText, .userText {
+    margin: 10px 0;
+    padding: 10px 14px;
+    border-radius: 16px;
+    max-width: 75%;
+    line-height: 1.4;
+    display: inline-block;
+    clear: both;
+}
+
+.botText {
+    background-color: #e0f7fa;
+    color: #00695c;
+    float: left;
+}
+
+.userText {
+    background-color: #d1c4e9;
+    color: #4a148c;
+    float: right;
+    text-align: right;
+}
+
+#userInput {
+    width: 80%;
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    gap: 10px;
+}
+
+#textInput {
+    flex: 1;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 1em;
+}
+
+#buttonInput {
+    padding: 12px 20px;
+    border: none;
+    background-color: #4caf50;
+    color: white;
+    border-radius: 8px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#buttonInput:hover {
+    background-color: #388e3c;
+}
